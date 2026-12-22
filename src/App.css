@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+/* the font is loaded once, in index.html */
+body,
+input,
+button {
+  font-family: "Patrick Hand", cursive;
+}
